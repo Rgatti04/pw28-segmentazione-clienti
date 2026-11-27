@@ -1,0 +1,5 @@
+Gruppo,Nome_Gruppo,Clienti,Quota_%,Num_Richieste,Importo_Medio,Importo_Totale,Giorni_Ultima_Richiesta,Anzianita_Giorni,Categoria_Prevalente
+1,Clienti fedeli,73,14.7,21.8,48.8,1064.4,7.6,291.6,Pulizie
+2,Occasionali alto valore,175,35.4,4.5,100.3,442.6,71.8,210.5,Piccole riparazioni
+3,Inattivi,125,25.3,2.7,58.0,155.3,209.4,271.8,Piccole riparazioni
+4,Nuovi clienti,122,24.6,2.4,55.4,134.0,21.0,55.2,Pulizie

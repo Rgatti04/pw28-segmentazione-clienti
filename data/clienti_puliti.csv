@@ -1,0 +1,496 @@
+Id_Cliente,Zona,Data_Iscrizione,Num_Richieste,Importo_Totale,Giorni_Ultima_Richiesta,Categoria_Preferita,Anzianita_Giorni,Importo_Medio,Fascia_Spesa
+C0001,Est,2025-11-01,22,1366.72,15,Pulizie,364,62.12,Alta
+C0002,Centro,2025-11-01,22,974.04,12,Pulizie,364,44.27,Alta
+C0003,Ovest,2025-11-01,5,522.16,111,Piccole riparazioni,364,104.43,Alta
+C0004,Nord,2025-11-01,4,250.32,236,Traslochi,364,62.58,Media
+C0005,Est,2025-11-02,28,1606.63,15,Pulizie,363,57.38,Alta
+C0006,Sud,2025-11-03,30,1351.72,7,Pulizie,362,45.06,Alta
+C0007,Nord,2025-11-03,6,585.29,37,Assistenza informatica,362,97.55,Alta
+C0008,Centro,2025-11-03,6,364.95,32,Assistenza informatica,362,60.82,Media
+C0009,Ovest,2025-11-05,5,495.38,57,Piccole riparazioni,360,99.08,Alta
+C0010,Centro,2025-11-05,6,616.54,116,Assistenza informatica,360,102.76,Alta
+C0011,Centro,2025-11-05,1,61.76,333,Traslochi,360,61.76,Bassa
+C0012,Ovest,2025-11-06,5,626.62,88,Traslochi,359,125.32,Alta
+C0013,Nord,2025-11-06,3,140.26,329,Piccole riparazioni,359,46.75,Bassa
+C0015,Nord,2025-11-07,5,606.74,99,Assistenza informatica,358,121.35,Alta
+C0016,Nord,2025-11-08,28,1278.66,13,Pulizie,357,45.67,Alta
+C0017,Nord,2025-11-08,3,329.84,23,Assistenza informatica,357,109.95,Media
+C0018,Centro,2025-11-08,2,218.87,86,Pulizie,357,109.44,Media
+C0019,Est,2025-11-08,6,525.57,65,Piccole riparazioni,357,87.6,Alta
+C0020,Centro,2025-11-08,1,50.24,240,Giardinaggio,357,50.24,Bassa
+C0021,Ovest,2025-11-09,4,260.59,327,Traslochi,356,65.15,Media
+C0022,Nord,2025-11-09,4,219.69,310,Piccole riparazioni,356,54.92,Media
+C0023,Sud,2025-11-10,17,798.54,3,Pulizie,355,46.97,Alta
+C0024,Centro,2025-11-10,7,755.85,24,Piccole riparazioni,355,107.98,Alta
+C0025,Ovest,2025-11-10,2,81.65,200,Assistenza informatica,355,40.83,Bassa
+C0026,Nord,2025-11-11,3,390.88,21,Pulizie,354,130.29,Media
+C0027,Centro,2025-11-12,2,120.68,166,Giardinaggio,353,60.34,Bassa
+C0028,Nord,2025-11-13,20,1168.88,2,Giardinaggio,352,58.44,Alta
+C0029,Ovest,2025-11-15,22,796.17,14,Pulizie,350,36.19,Alta
+C0030,Est,2025-11-15,26,1365.41,6,Assistenza informatica,350,52.52,Alta
+C0031,Est,2025-11-15,3,300.6,120,Pulizie,350,100.2,Media
+C0032,Nord,2025-11-15,6,578.9,54,Traslochi,350,96.48,Alta
+C0033,Centro,2025-11-15,3,247.17,312,Giardinaggio,350,82.39,Media
+C0035,Est,2025-11-16,1,90.79,211,Pulizie,349,90.79,Bassa
+C0036,Ovest,2025-11-16,1,86.14,222,Giardinaggio,349,86.14,Bassa
+C0037,Sud,2025-11-17,7,572.75,74,Pulizie,348,81.82,Alta
+C0038,Centro,2025-11-17,4,168.41,331,Giardinaggio,348,42.1,Media
+C0039,Ovest,2025-11-18,3,224.17,177,Pulizie,347,74.72,Media
+C0040,Ovest,2025-11-20,5,412.27,57,Piccole riparazioni,345,82.45,Media
+C0041,Centro,2025-11-21,3,330.54,99,Traslochi,344,110.18,Media
+C0042,Nord,2025-11-21,2,161.13,162,Traslochi,344,80.56,Bassa
+C0043,Sud,2025-11-22,1,61.42,320,Assistenza informatica,343,61.42,Bassa
+C0044,Nord,2025-11-23,23,1082.89,11,Pulizie,342,47.08,Alta
+C0045,Centro,2025-11-24,7,668.26,22,Piccole riparazioni,341,95.47,Alta
+C0046,Est,2025-11-25,5,138.59,104,Giardinaggio,340,27.72,Bassa
+C0047,Centro,2025-11-25,5,378.44,78,Assistenza informatica,340,75.69,Media
+C0048,Nord,2025-11-25,2,90.11,170,Assistenza informatica,340,45.06,Bassa
+C0049,Sud,2025-11-26,19,1072.18,8,Pulizie,339,56.43,Alta
+C0050,Centro,2025-11-26,4,301.8,63,Traslochi,339,75.45,Media
+C0051,Nord,2025-11-26,2,139.96,29,Pulizie,339,69.98,Bassa
+C0052,Est,2025-11-26,3,211.21,117,Assistenza informatica,339,70.4,Media
+C0053,Centro,2025-11-26,3,317.6,29,Piccole riparazioni,339,105.87,Media
+C0054,Est,2025-11-27,2,97.32,202,Assistenza informatica,338,48.66,Bassa
+C0055,Centro,2025-11-28,17,633.45,15,Pulizie,337,37.26,Alta
+C0056,Centro,2025-11-28,4,359.77,107,Pulizie,337,89.94,Media
+C0057,Sud,2025-11-28,3,251.9,233,Giardinaggio,337,83.97,Media
+C0058,Centro,2025-11-28,1,54.67,331,Assistenza informatica,337,54.67,Bassa
+C0059,Centro,2025-11-28,4,253.85,203,Piccole riparazioni,337,63.46,Media
+C0060,Centro,2025-11-29,6,549.37,112,Piccole riparazioni,336,91.56,Alta
+C0061,Est,2025-11-30,21,771.72,14,Pulizie,335,36.75,Alta
+C0062,Est,2025-11-30,5,461.29,70,Giardinaggio,335,92.26,Alta
+C0063,Centro,2025-12-01,4,236.69,262,Assistenza informatica,334,59.17,Media
+C0064,Ovest,2025-12-02,5,406.18,108,Giardinaggio,333,81.24,Media
+C0065,Ovest,2025-12-02,1,44.53,161,Piccole riparazioni,333,44.53,Bassa
+C0066,Centro,2025-12-03,22,814.9,10,Traslochi,332,37.04,Alta
+C0067,Est,2025-12-03,22,1149.53,2,Piccole riparazioni,332,52.25,Alta
+C0068,Nord,2025-12-04,5,606.21,44,Giardinaggio,331,121.24,Alta
+C0069,Ovest,2025-12-04,4,160.39,305,Piccole riparazioni,331,40.1,Bassa
+C0070,Centro,2025-12-05,20,954.48,15,Giardinaggio,330,47.72,Alta
+C0071,Nord,2025-12-05,23,944.27,9,Giardinaggio,330,41.06,Alta
+C0072,Sud,2025-12-05,7,580.44,83,Traslochi,330,82.92,Alta
+C0073,Est,2025-12-05,3,199.08,213,Piccole riparazioni,330,66.36,Media
+C0074,Centro,2025-12-07,20,1135.94,7,Pulizie,328,56.8,Alta
+C0075,Sud,2025-12-07,2,134.69,294,Piccole riparazioni,328,67.34,Bassa
+C0076,Centro,2025-12-08,6,510.38,120,Giardinaggio,327,85.06,Alta
+C0077,Nord,2025-12-09,23,1448.45,13,Pulizie,326,62.98,Alta
+C0078,Est,2025-12-09,3,357.88,25,Piccole riparazioni,326,119.29,Media
+C0079,Ovest,2025-12-10,5,478.59,52,Giardinaggio,325,95.72,Alta
+C0080,Centro,2025-12-11,24,1022.03,12,Giardinaggio,324,42.58,Alta
+C0081,Centro,2025-12-11,18,646.83,8,Pulizie,324,35.94,Alta
+C0082,Nord,2025-12-11,3,244.7,79,Assistenza informatica,324,81.57,Media
+C0083,Centro,2025-12-12,24,981.98,11,Traslochi,323,40.92,Alta
+C0084,Est,2025-12-12,4,353.21,54,Giardinaggio,323,88.3,Media
+C0085,Centro,2025-12-13,3,256.12,42,Piccole riparazioni,322,85.37,Media
+C0086,Ovest,2025-12-14,17,626.5,13,Assistenza informatica,321,36.85,Alta
+C0087,Sud,2025-12-14,23,1317.11,13,Giardinaggio,321,57.27,Alta
+C0088,Sud,2025-12-16,18,951.28,2,Traslochi,319,52.85,Alta
+C0089,Ovest,2025-12-16,4,191.2,291,Pulizie,319,47.8,Media
+C0090,Est,2025-12-17,5,385.28,33,Traslochi,318,77.06,Media
+C0091,Sud,2025-12-17,3,173.32,168,Pulizie,318,57.77,Media
+C0092,Sud,2025-12-17,4,231.0,295,Giardinaggio,318,57.75,Media
+C0093,Nord,2025-12-17,1,55.89,223,Piccole riparazioni,318,55.89,Bassa
+C0094,Ovest,2025-12-18,19,1030.84,3,Assistenza informatica,317,54.25,Alta
+C0095,Ovest,2025-12-19,3,421.6,103,Assistenza informatica,316,140.53,Alta
+C0096,Centro,2025-12-19,4,249.66,115,Giardinaggio,316,62.42,Media
+C0097,Centro,2025-12-19,1,57.93,166,Piccole riparazioni,316,57.93,Bassa
+C0098,Centro,2025-12-21,21,1257.81,8,Giardinaggio,314,59.9,Alta
+C0099,Sud,2025-12-21,24,1121.03,7,Assistenza informatica,314,46.71,Alta
+C0100,Est,2025-12-21,5,542.24,59,Traslochi,314,108.45,Alta
+C0101,Ovest,2025-12-21,1,74.15,309,Giardinaggio,314,74.15,Bassa
+C0102,Sud,2025-12-22,25,1287.6,1,Pulizie,313,51.5,Alta
+C0103,Ovest,2025-12-22,2,216.99,91,Assistenza informatica,313,108.5,Media
+C0104,Nord,2025-12-22,5,492.99,48,Assistenza informatica,313,98.6,Alta
+C0105,Sud,2025-12-22,1,89.02,299,Giardinaggio,313,89.02,Bassa
+C0106,Ovest,2025-12-23,3,231.32,227,Pulizie,312,77.11,Media
+C0107,Centro,2025-12-23,3,82.74,236,Pulizie,312,27.58,Bassa
+C0108,Centro,2025-12-24,22,1185.27,12,Pulizie,311,53.88,Alta
+C0109,Sud,2025-12-24,22,1070.11,4,Assistenza informatica,311,48.64,Alta
+C0110,Est,2025-12-24,4,160.41,297,Non indicata,311,40.1,Bassa
+C0111,Nord,2025-12-25,3,259.25,34,Pulizie,310,86.42,Media
+C0112,Sud,2025-12-27,3,243.05,72,Piccole riparazioni,308,81.02,Media
+C0113,Nord,2025-12-27,2,128.36,249,Assistenza informatica,308,64.18,Bassa
+C0114,Est,2025-12-27,1,57.33,267,Assistenza informatica,308,57.33,Bassa
+C0115,Centro,2025-12-28,22,1151.49,11,Pulizie,307,52.34,Alta
+C0116,Est,2025-12-28,3,98.0,172,Piccole riparazioni,307,32.67,Bassa
+C0117,Sud,2025-12-29,3,181.77,277,Giardinaggio,306,60.59,Media
+C0118,Centro,2025-12-29,3,178.62,157,Pulizie,306,59.54,Media
+C0119,Est,2025-12-30,22,950.29,9,Pulizie,305,43.2,Alta
+C0120,Nord,2025-12-30,24,1201.9,0,Pulizie,305,50.08,Alta
+C0121,Est,2025-12-30,3,198.45,269,Pulizie,305,66.15,Media
+C0122,Est,2025-12-31,3,267.56,38,Piccole riparazioni,304,89.19,Media
+C0123,Ovest,2026-01-02,18,877.21,0,Pulizie,302,48.73,Alta
+C0124,Centro,2026-01-02,15,670.26,5,Giardinaggio,302,44.68,Alta
+C0125,Est,2026-01-03,4,354.27,47,Traslochi,301,88.57,Media
+C0126,Centro,2026-01-04,16,682.37,9,Pulizie,300,42.65,Alta
+C0127,Nord,2026-01-04,4,489.79,68,Traslochi,300,122.45,Alta
+C0128,Sud,2026-01-04,4,308.07,90,Piccole riparazioni,300,77.02,Media
+C0129,Sud,2026-01-05,6,874.71,57,Traslochi,299,145.78,Alta
+C0131,Sud,2026-01-06,5,482.74,37,Giardinaggio,298,96.55,Alta
+C0132,Centro,2026-01-06,4,167.98,196,Piccole riparazioni,298,42.0,Bassa
+C0133,Nord,2026-01-07,26,1412.53,7,Piccole riparazioni,297,54.33,Alta
+C0134,Centro,2026-01-07,5,250.43,117,Piccole riparazioni,297,50.09,Media
+C0135,Sud,2026-01-08,4,188.61,265,Assistenza informatica,296,47.15,Media
+C0136,Est,2026-01-08,1,45.7,180,Giardinaggio,296,45.7,Bassa
+C0137,Centro,2026-01-09,20,1233.06,2,Pulizie,295,61.65,Alta
+C0138,Sud,2026-01-09,3,215.3,251,Assistenza informatica,295,71.77,Media
+C0139,Nord,2026-01-11,2,167.07,184,Pulizie,293,83.54,Bassa
+C0140,Centro,2026-01-11,3,77.74,291,Assistenza informatica,293,25.91,Bassa
+C0141,Est,2026-01-12,3,206.74,273,Piccole riparazioni,292,68.91,Media
+C0142,Nord,2026-01-12,4,166.33,265,Piccole riparazioni,292,41.58,Bassa
+C0143,Est,2026-01-13,6,518.0,36,Giardinaggio,291,86.33,Alta
+C0144,Sud,2026-01-14,22,1324.05,4,Assistenza informatica,290,60.18,Alta
+C0145,Centro,2026-01-14,1,39.36,153,Pulizie,290,39.36,Bassa
+C0146,Centro,2026-01-15,21,968.12,2,Pulizie,289,46.1,Alta
+C0147,Centro,2026-01-15,2,216.75,196,Piccole riparazioni,289,108.38,Media
+C0148,Sud,2026-01-15,1,67.64,216,Giardinaggio,289,67.64,Bassa
+C0149,Centro,2026-01-17,4,570.53,46,Giardinaggio,287,142.63,Alta
+C0150,Nord,2026-01-17,5,522.55,23,Assistenza informatica,287,104.51,Alta
+C0151,Est,2026-01-19,6,724.14,27,Assistenza informatica,285,120.69,Alta
+C0152,Est,2026-01-20,20,1057.87,2,Pulizie,284,52.89,Alta
+C0153,Ovest,2026-01-20,3,244.97,172,Piccole riparazioni,284,81.66,Media
+C0154,Sud,2026-01-21,6,732.8,58,Assistenza informatica,283,122.13,Alta
+C0155,Est,2026-01-21,6,587.61,97,Piccole riparazioni,283,97.94,Alta
+C0156,Ovest,2026-01-21,1,66.17,233,Piccole riparazioni,283,66.17,Bassa
+C0157,Centro,2026-01-21,4,207.75,168,Piccole riparazioni,283,51.94,Media
+C0158,Est,2026-01-21,4,465.92,153,Piccole riparazioni,283,116.48,Alta
+C0159,Sud,2026-01-24,4,254.45,204,Pulizie,280,63.61,Media
+C0160,Centro,2026-01-24,1,50.85,211,Giardinaggio,280,50.85,Bassa
+C0161,Centro,2026-01-24,2,100.46,276,Traslochi,280,50.23,Bassa
+C0162,Ovest,2026-01-25,18,936.21,9,Giardinaggio,279,52.01,Alta
+C0163,Ovest,2026-01-26,5,442.97,44,Piccole riparazioni,278,88.59,Alta
+C0164,Est,2026-01-29,23,989.51,2,Piccole riparazioni,275,43.02,Alta
+C0165,Nord,2026-01-30,2,146.88,269,Pulizie,274,73.44,Bassa
+C0166,Nord,2026-01-31,23,1056.78,13,Giardinaggio,273,45.95,Alta
+C0167,Centro,2026-02-01,4,627.52,98,Piccole riparazioni,272,156.88,Alta
+C0168,Centro,2026-02-01,4,207.9,68,Assistenza informatica,272,51.98,Media
+C0169,Sud,2026-02-01,1,63.71,262,Piccole riparazioni,272,63.71,Bassa
+C0170,Centro,2026-02-01,2,154.38,167,Giardinaggio,272,77.19,Bassa
+C0171,Ovest,2026-02-02,3,307.27,88,Piccole riparazioni,271,102.42,Media
+C0172,Centro,2026-02-02,4,294.85,151,Piccole riparazioni,271,73.71,Media
+C0174,Sud,2026-02-04,23,1201.14,13,Pulizie,269,52.22,Alta
+C0175,Est,2026-02-06,26,1221.43,6,Pulizie,267,46.98,Alta
+C0176,Nord,2026-02-06,5,563.61,98,Assistenza informatica,267,112.72,Alta
+C0177,Est,2026-02-06,4,389.65,94,Piccole riparazioni,267,97.41,Media
+C0178,Centro,2026-02-06,3,238.63,203,Giardinaggio,267,79.54,Media
+C0179,Centro,2026-02-06,3,84.47,224,Piccole riparazioni,267,28.16,Bassa
+C0180,Centro,2026-02-07,16,909.14,1,Pulizie,266,56.82,Alta
+C0181,Nord,2026-02-07,5,485.87,80,Traslochi,266,97.17,Alta
+C0182,Est,2026-02-08,29,1396.87,8,Pulizie,265,48.17,Alta
+C0183,Ovest,2026-02-08,2,90.51,164,Non indicata,265,45.26,Bassa
+C0184,Centro,2026-02-08,1,32.03,236,Assistenza informatica,265,32.03,Bassa
+C0185,Est,2026-02-09,16,814.26,2,Pulizie,264,50.89,Alta
+C0186,Centro,2026-02-09,20,1217.73,15,Pulizie,264,60.89,Alta
+C0187,Sud,2026-02-09,4,216.81,243,Pulizie,264,54.2,Media
+C0188,Centro,2026-02-09,3,255.23,193,Pulizie,264,85.08,Media
+C0189,Est,2026-02-10,4,494.81,38,Giardinaggio,263,123.7,Alta
+C0190,Centro,2026-02-11,19,1010.45,14,Pulizie,262,53.18,Alta
+C0191,Nord,2026-02-11,4,162.76,150,Assistenza informatica,262,40.69,Bassa
+C0192,Nord,2026-02-12,6,714.6,95,Non indicata,261,119.1,Alta
+C0193,Centro,2026-02-12,2,192.71,191,Assistenza informatica,261,96.36,Media
+C0194,Est,2026-02-13,4,207.37,220,Traslochi,260,51.84,Media
+C0195,Centro,2026-02-15,4,221.37,240,Traslochi,258,55.34,Media
+C0196,Nord,2026-02-16,21,942.24,3,Piccole riparazioni,257,44.87,Alta
+C0197,Nord,2026-02-16,4,209.12,222,Piccole riparazioni,257,52.28,Media
+C0198,Sud,2026-02-17,22,920.17,7,Assistenza informatica,256,41.83,Alta
+C0199,Centro,2026-02-17,3,81.16,176,Traslochi,256,27.05,Bassa
+C0200,Ovest,2026-02-17,4,306.33,210,Non indicata,256,76.58,Media
+C0201,Nord,2026-02-18,5,651.83,85,Piccole riparazioni,255,130.37,Alta
+C0202,Ovest,2026-02-19,19,915.88,9,Piccole riparazioni,254,48.2,Alta
+C0203,Ovest,2026-02-19,5,386.91,113,Giardinaggio,254,77.38,Media
+C0204,Ovest,2026-02-19,3,227.14,183,Non indicata,254,75.71,Media
+C0205,Centro,2026-02-20,4,186.06,225,Assistenza informatica,253,46.52,Media
+C0206,Ovest,2026-02-21,27,1383.27,9,Pulizie,252,51.23,Alta
+C0207,Ovest,2026-02-21,5,462.23,118,Pulizie,252,92.45,Alta
+C0208,Nord,2026-02-22,21,951.65,5,Pulizie,251,45.32,Alta
+C0209,Sud,2026-02-24,26,1383.83,7,Pulizie,249,53.22,Alta
+C0210,Centro,2026-02-24,24,778.71,4,Pulizie,249,32.45,Alta
+C0211,Nord,2026-02-25,7,671.39,63,Pulizie,248,95.91,Alta
+C0212,Est,2026-02-25,1,77.02,104,Piccole riparazioni,248,77.02,Bassa
+C0213,Sud,2026-02-25,4,249.36,119,Traslochi,248,62.34,Media
+C0214,Ovest,2026-02-28,20,903.12,4,Pulizie,245,45.16,Alta
+C0215,Est,2026-03-01,5,463.77,75,Giardinaggio,244,92.75,Alta
+C0216,Centro,2026-03-02,3,203.85,109,Piccole riparazioni,243,67.95,Media
+C0217,Centro,2026-03-02,6,437.12,117,Assistenza informatica,243,72.85,Alta
+C0218,Centro,2026-03-02,2,159.01,209,Piccole riparazioni,243,79.5,Bassa
+C0219,Centro,2026-03-03,2,249.03,25,Non indicata,242,124.52,Media
+C0220,Centro,2026-03-04,1,63.62,221,Pulizie,241,63.62,Bassa
+C0221,Centro,2026-03-04,4,255.36,209,Giardinaggio,241,63.84,Media
+C0222,Nord,2026-03-05,1,88.78,191,Piccole riparazioni,240,88.78,Bassa
+C0223,Nord,2026-03-06,3,207.54,36,Piccole riparazioni,239,69.18,Media
+C0224,Sud,2026-03-06,4,375.53,165,Traslochi,239,93.88,Media
+C0225,Est,2026-03-07,3,138.49,174,Assistenza informatica,238,46.16,Bassa
+C0226,Nord,2026-03-07,1,48.85,185,Giardinaggio,238,48.85,Bassa
+C0227,Centro,2026-03-08,22,987.67,7,Giardinaggio,237,44.89,Alta
+C0228,Sud,2026-03-08,3,303.47,100,Piccole riparazioni,237,101.16,Media
+C0229,Centro,2026-03-08,4,262.54,179,Piccole riparazioni,237,65.64,Media
+C0230,Sud,2026-03-09,24,1624.94,1,Pulizie,236,67.71,Alta
+C0231,Centro,2026-03-10,20,969.64,4,Pulizie,235,48.48,Alta
+C0232,Nord,2026-03-10,23,1303.28,7,Pulizie,235,56.66,Alta
+C0233,Ovest,2026-03-10,3,277.15,56,Piccole riparazioni,235,92.38,Media
+C0234,Est,2026-03-11,4,279.3,179,Pulizie,234,69.82,Media
+C0235,Centro,2026-03-12,24,1214.02,5,Giardinaggio,233,50.58,Alta
+C0236,Centro,2026-03-12,3,291.58,48,Traslochi,233,97.19,Media
+C0237,Centro,2026-03-12,3,251.01,220,Pulizie,233,83.67,Media
+C0238,Ovest,2026-03-14,8,840.15,113,Assistenza informatica,231,105.02,Alta
+C0239,Est,2026-03-14,4,337.94,51,Assistenza informatica,231,84.48,Media
+C0240,Nord,2026-03-14,4,129.14,167,Assistenza informatica,231,32.28,Bassa
+C0241,Ovest,2026-03-15,22,958.15,12,Pulizie,230,43.55,Alta
+C0242,Centro,2026-03-16,3,101.29,169,Piccole riparazioni,229,33.76,Bassa
+C0243,Centro,2026-03-17,20,1206.09,9,Pulizie,228,60.3,Alta
+C0244,Ovest,2026-03-17,3,336.13,76,Piccole riparazioni,228,112.04,Media
+C0245,Ovest,2026-03-17,3,195.24,226,Pulizie,228,65.08,Media
+C0246,Nord,2026-03-17,4,287.04,184,Piccole riparazioni,228,71.76,Media
+C0247,Nord,2026-03-18,7,682.93,93,Piccole riparazioni,227,97.56,Alta
+C0248,Est,2026-03-19,19,773.77,15,Pulizie,226,40.72,Alta
+C0249,Est,2026-03-19,4,257.23,200,Giardinaggio,226,64.31,Media
+C0250,Est,2026-03-20,7,630.04,56,Pulizie,225,90.01,Alta
+C0251,Est,2026-03-21,4,214.33,157,Assistenza informatica,224,53.58,Media
+C0252,Ovest,2026-03-23,20,641.99,3,Pulizie,222,32.1,Alta
+C0253,Sud,2026-03-23,1,92.08,188,Traslochi,222,92.08,Bassa
+C0254,Centro,2026-03-25,23,958.18,2,Traslochi,220,41.66,Alta
+C0255,Est,2026-03-25,7,420.94,108,Piccole riparazioni,220,60.13,Media
+C0256,Centro,2026-03-25,3,303.75,92,Traslochi,220,101.25,Media
+C0257,Centro,2026-03-25,1,74.52,161,Piccole riparazioni,220,74.52,Bassa
+C0258,Centro,2026-03-26,3,312.6,44,Pulizie,219,104.2,Media
+C0259,Nord,2026-03-26,4,491.36,96,Pulizie,219,122.84,Alta
+C0260,Centro,2026-03-27,23,1264.74,6,Piccole riparazioni,218,54.99,Alta
+C0261,Est,2026-03-28,23,928.37,7,Piccole riparazioni,217,40.36,Alta
+C0262,Sud,2026-03-28,3,168.39,178,Piccole riparazioni,217,56.13,Bassa
+C0263,Centro,2026-03-29,3,148.68,162,Assistenza informatica,216,49.56,Bassa
+C0264,Centro,2026-03-30,27,1194.59,7,Pulizie,215,44.24,Alta
+C0265,Sud,2026-03-31,3,64.67,176,Traslochi,214,21.56,Bassa
+C0266,Nord,2026-04-01,3,122.25,79,Traslochi,213,40.75,Bassa
+C0267,Sud,2026-04-01,5,578.13,70,Piccole riparazioni,213,115.63,Alta
+C0268,Sud,2026-04-01,3,222.24,171,Pulizie,213,74.08,Media
+C0269,Sud,2026-04-02,4,444.46,85,Traslochi,212,111.12,Alta
+C0270,Nord,2026-04-02,4,385.29,207,Giardinaggio,212,96.32,Media
+C0271,Sud,2026-04-02,1,51.57,204,Piccole riparazioni,212,51.57,Bassa
+C0272,Est,2026-04-03,4,503.31,73,Assistenza informatica,211,125.83,Alta
+C0273,Centro,2026-04-05,6,819.21,25,Pulizie,209,136.54,Alta
+C0274,Ovest,2026-04-05,4,214.15,164,Pulizie,209,53.54,Media
+C0275,Est,2026-04-05,3,107.32,206,Piccole riparazioni,209,35.77,Bassa
+C0276,Sud,2026-04-07,1,30.25,162,Pulizie,207,30.25,Bassa
+C0277,Ovest,2026-04-10,5,479.76,51,Pulizie,204,95.95,Alta
+C0278,Est,2026-04-10,4,233.22,150,Giardinaggio,204,58.3,Media
+C0279,Ovest,2026-04-11,4,365.29,106,Traslochi,203,91.32,Media
+C0280,Ovest,2026-04-11,2,110.39,154,Piccole riparazioni,203,55.2,Bassa
+C0281,Centro,2026-04-11,2,103.27,184,Traslochi,203,51.64,Bassa
+C0282,Est,2026-04-12,3,290.4,102,Assistenza informatica,202,96.8,Media
+C0283,Est,2026-04-12,5,403.64,84,Pulizie,202,80.73,Media
+C0284,Nord,2026-04-12,4,179.53,183,Piccole riparazioni,202,44.88,Media
+C0285,Ovest,2026-04-12,3,169.95,150,Giardinaggio,202,56.65,Media
+C0286,Nord,2026-04-12,3,171.87,196,Assistenza informatica,202,57.29,Media
+C0287,Centro,2026-04-13,2,74.07,168,Assistenza informatica,201,37.03,Bassa
+C0288,Sud,2026-04-14,1,33.25,198,Pulizie,200,33.25,Bassa
+C0289,Ovest,2026-04-16,3,176.54,190,Pulizie,198,58.85,Media
+C0290,Est,2026-04-17,3,309.34,78,Assistenza informatica,197,103.11,Media
+C0291,Ovest,2026-04-17,4,212.84,163,Piccole riparazioni,197,53.21,Media
+C0292,Nord,2026-04-17,4,197.5,168,Traslochi,197,49.38,Media
+C0293,Est,2026-04-18,8,814.5,32,Traslochi,196,101.81,Alta
+C0294,Centro,2026-04-18,4,317.73,184,Traslochi,196,79.43,Media
+C0295,Ovest,2026-04-18,2,82.82,154,Pulizie,196,41.41,Bassa
+C0296,Nord,2026-04-19,3,385.98,40,Traslochi,195,128.66,Media
+C0297,Est,2026-04-19,3,327.9,46,Piccole riparazioni,195,109.3,Media
+C0298,Nord,2026-04-19,7,438.45,99,Giardinaggio,195,62.64,Alta
+C0299,Est,2026-04-20,4,495.53,74,Assistenza informatica,194,123.88,Alta
+C0300,Est,2026-04-20,3,81.14,154,Assistenza informatica,194,27.05,Bassa
+C0301,Est,2026-04-21,7,621.91,117,Traslochi,193,88.84,Alta
+C0302,Est,2026-04-21,2,194.89,66,Traslochi,193,97.44,Media
+C0303,Est,2026-04-22,1,126.8,111,Traslochi,192,126.8,Bassa
+C0304,Sud,2026-04-22,5,430.54,114,Assistenza informatica,192,86.11,Alta
+C0305,Nord,2026-04-24,5,364.29,111,Piccole riparazioni,190,72.86,Media
+C0306,Centro,2026-04-24,4,212.61,163,Piccole riparazioni,190,53.15,Media
+C0307,Nord,2026-04-24,3,141.75,169,Piccole riparazioni,190,47.25,Bassa
+C0308,Centro,2026-04-24,1,63.89,189,Traslochi,190,63.89,Bassa
+C0309,Ovest,2026-04-25,4,311.73,89,Pulizie,189,77.93,Media
+C0310,Ovest,2026-04-25,1,75.18,168,Assistenza informatica,189,75.18,Bassa
+C0311,Centro,2026-04-25,1,61.48,169,Pulizie,189,61.48,Bassa
+C0312,Centro,2026-04-26,6,488.67,117,Pulizie,188,81.45,Alta
+C0313,Centro,2026-04-26,3,245.13,33,Traslochi,188,81.71,Media
+C0314,Centro,2026-04-27,4,460.5,24,Assistenza informatica,187,115.12,Alta
+C0315,Nord,2026-04-27,5,627.37,103,Traslochi,187,125.47,Alta
+C0316,Centro,2026-04-27,4,407.72,57,Pulizie,187,101.93,Media
+C0317,Ovest,2026-04-28,2,148.6,39,Traslochi,186,74.3,Bassa
+C0318,Nord,2026-04-30,2,79.44,179,Piccole riparazioni,184,39.72,Bassa
+C0319,Ovest,2026-05-01,5,581.95,93,Pulizie,183,116.39,Alta
+C0320,Nord,2026-05-01,3,310.22,114,Pulizie,183,103.41,Media
+C0321,Centro,2026-05-09,5,512.16,83,Pulizie,175,102.43,Alta
+C0322,Centro,2026-05-12,2,204.68,101,Pulizie,172,102.34,Media
+C0323,Centro,2026-05-12,6,557.66,109,Traslochi,172,92.94,Alta
+C0324,Centro,2026-05-14,7,542.03,95,Piccole riparazioni,170,77.43,Alta
+C0325,Nord,2026-05-14,7,756.03,75,Assistenza informatica,170,108.0,Alta
+C0326,Ovest,2026-05-17,4,390.19,23,Pulizie,167,97.55,Media
+C0327,Sud,2026-05-17,8,752.09,82,Piccole riparazioni,167,94.01,Alta
+C0328,Sud,2026-05-19,3,326.34,108,Assistenza informatica,165,108.78,Media
+C0329,Nord,2026-05-20,6,591.58,92,Assistenza informatica,164,98.6,Alta
+C0330,Nord,2026-05-24,3,348.63,84,Pulizie,160,116.21,Media
+C0331,Nord,2026-05-24,3,274.62,40,Assistenza informatica,160,91.54,Media
+C0332,Centro,2026-05-27,5,452.06,79,Traslochi,157,90.41,Alta
+C0333,Nord,2026-05-29,4,194.34,110,Piccole riparazioni,155,48.58,Media
+C0334,Ovest,2026-05-29,5,284.55,61,Piccole riparazioni,155,56.91,Media
+C0335,Centro,2026-05-30,4,585.59,49,Giardinaggio,154,146.4,Alta
+C0336,Centro,2026-05-30,3,255.62,115,Piccole riparazioni,154,85.21,Media
+C0337,Sud,2026-05-31,5,462.72,48,Traslochi,153,92.54,Alta
+C0338,Centro,2026-06-01,8,822.27,120,Assistenza informatica,152,102.78,Alta
+C0340,Est,2026-06-02,5,535.62,21,Piccole riparazioni,151,107.12,Alta
+C0341,Centro,2026-06-03,5,474.12,94,Pulizie,150,94.82,Alta
+C0342,Centro,2026-06-06,5,406.97,81,Piccole riparazioni,147,81.39,Media
+C0343,Centro,2026-06-08,3,382.87,83,Traslochi,145,127.62,Media
+C0344,Centro,2026-06-09,6,620.9,74,Piccole riparazioni,144,103.48,Alta
+C0345,Sud,2026-06-10,3,199.43,36,Piccole riparazioni,143,66.48,Media
+C0346,Ovest,2026-06-11,6,470.29,103,Traslochi,142,78.38,Alta
+C0347,Centro,2026-06-12,2,251.03,95,Piccole riparazioni,141,125.52,Media
+C0348,Centro,2026-06-12,2,190.99,46,Assistenza informatica,141,95.5,Media
+C0349,Centro,2026-06-12,6,642.95,47,Traslochi,141,107.16,Alta
+C0350,Ovest,2026-06-13,2,134.59,96,Piccole riparazioni,140,67.3,Bassa
+C0351,Centro,2026-06-14,3,286.66,78,Pulizie,139,95.55,Media
+C0352,Centro,2026-06-15,6,646.91,49,Pulizie,138,107.82,Alta
+C0353,Sud,2026-06-16,8,670.65,82,Piccole riparazioni,137,83.83,Alta
+C0354,Centro,2026-06-16,4,482.96,71,Piccole riparazioni,137,120.74,Alta
+C0355,Nord,2026-06-19,4,401.46,21,Piccole riparazioni,134,100.36,Media
+C0356,Ovest,2026-06-20,6,566.78,110,Assistenza informatica,133,94.46,Alta
+C0357,Nord,2026-06-23,7,641.6,50,Giardinaggio,130,91.66,Alta
+C0358,Nord,2026-06-24,3,233.32,60,Traslochi,129,77.77,Media
+C0359,Sud,2026-06-25,5,384.04,90,Traslochi,128,76.81,Media
+C0360,Est,2026-06-27,5,362.09,70,Piccole riparazioni,126,72.42,Media
+C0361,Est,2026-06-30,7,691.13,83,Pulizie,123,98.73,Alta
+C0362,Centro,2026-07-01,5,462.18,93,Traslochi,122,92.44,Alta
+C0363,Centro,2026-07-04,5,303.98,23,Traslochi,119,60.8,Media
+C0364,Centro,2026-07-09,3,213.34,43,Piccole riparazioni,114,71.11,Media
+C0365,Nord,2026-07-11,8,724.64,66,Piccole riparazioni,112,90.58,Alta
+C0366,Est,2026-07-15,3,260.85,40,Piccole riparazioni,108,86.95,Media
+C0367,Sud,2026-07-15,4,277.36,27,Giardinaggio,108,69.34,Media
+C0368,Ovest,2026-07-20,6,509.86,73,Traslochi,103,84.98,Alta
+C0369,Ovest,2026-07-20,6,558.1,88,Piccole riparazioni,103,93.02,Alta
+C0370,Ovest,2026-07-21,5,308.02,102,Traslochi,102,61.6,Media
+C0371,Centro,2026-07-21,5,420.97,93,Giardinaggio,102,84.19,Media
+C0372,Ovest,2026-07-22,3,221.8,24,Piccole riparazioni,101,73.93,Media
+C0373,Centro,2026-07-25,6,631.93,33,Piccole riparazioni,98,105.32,Alta
+C0374,Nord,2026-07-25,4,354.13,98,Piccole riparazioni,98,88.53,Media
+C0375,Nord,2026-07-26,6,502.41,24,Giardinaggio,97,83.74,Alta
+C0376,Sud,2026-07-26,4,334.18,37,Giardinaggio,97,83.54,Media
+C0377,Nord,2026-07-29,3,301.87,32,Pulizie,94,100.62,Media
+C0378,Sud,2026-07-30,6,538.04,29,Giardinaggio,93,89.67,Alta
+C0379,Nord,2026-07-31,3,250.39,34,Piccole riparazioni,92,83.46,Media
+C0380,Sud,2026-08-02,3,257.48,39,Piccole riparazioni,90,85.83,Media
+C0381,Sud,2026-08-06,4,262.47,86,Piccole riparazioni,86,65.62,Media
+C0382,Nord,2026-08-07,3,360.1,49,Traslochi,85,120.03,Media
+C0383,Nord,2026-08-09,3,214.33,83,Piccole riparazioni,83,71.44,Media
+C0384,Centro,2026-08-09,2,185.26,30,Piccole riparazioni,83,92.63,Media
+C0385,Ovest,2026-08-09,5,419.97,83,Piccole riparazioni,83,83.99,Media
+C0386,Nord,2026-08-09,7,601.41,83,Piccole riparazioni,83,85.92,Alta
+C0387,Sud,2026-08-11,2,226.3,81,Assistenza informatica,81,113.15,Media
+C0388,Centro,2026-08-12,5,502.72,41,Piccole riparazioni,80,100.54,Alta
+C0389,Centro,2026-08-15,2,182.89,77,Pulizie,77,91.44,Media
+C0390,Centro,2026-08-16,4,424.41,39,Traslochi,76,106.1,Alta
+C0391,Est,2026-08-16,5,366.04,50,Pulizie,76,73.21,Media
+C0392,Ovest,2026-08-18,3,359.99,74,Non indicata,74,120.0,Media
+C0393,Nord,2026-08-20,5,444.33,72,Assistenza informatica,72,88.87,Alta
+C0394,Sud,2026-08-20,3,283.8,72,Giardinaggio,72,94.6,Media
+C0395,Sud,2026-08-23,4,400.02,33,Piccole riparazioni,69,100.0,Media
+C0396,Centro,2026-08-24,3,296.86,33,Pulizie,68,98.95,Media
+C0397,Nord,2026-08-25,7,736.9,67,Traslochi,67,105.27,Alta
+C0398,Nord,2026-08-26,1,113.33,66,Non indicata,66,113.33,Bassa
+C0399,Nord,2026-08-28,3,289.61,50,Traslochi,64,96.54,Media
+C0400,Ovest,2026-08-28,3,321.77,64,Pulizie,64,107.26,Media
+C0401,Ovest,2026-09-17,1,62.17,2,Pulizie,44,62.17,Bassa
+C0402,Centro,2026-09-17,2,164.35,20,Assistenza informatica,44,82.18,Bassa
+C0403,Centro,2026-09-18,1,44.33,43,Assistenza informatica,43,44.33,Bassa
+C0404,Sud,2026-09-18,1,36.7,20,Giardinaggio,43,36.7,Bassa
+C0405,Est,2026-09-18,3,177.65,2,Assistenza informatica,43,59.22,Media
+C0406,Est,2026-09-18,1,68.64,20,Giardinaggio,43,68.64,Bassa
+C0407,Est,2026-09-18,2,106.3,33,Pulizie,43,53.15,Bassa
+C0408,Centro,2026-09-20,2,140.72,23,Giardinaggio,41,70.36,Bassa
+C0409,Centro,2026-09-21,1,51.57,22,Assistenza informatica,40,51.57,Bassa
+C0410,Nord,2026-09-21,1,34.79,39,Giardinaggio,40,34.79,Bassa
+C0411,Centro,2026-09-21,2,106.22,31,Assistenza informatica,40,53.11,Bassa
+C0412,Est,2026-09-22,3,116.55,13,Assistenza informatica,39,38.85,Bassa
+C0413,Centro,2026-09-23,3,198.04,9,Pulizie,38,66.01,Media
+C0414,Sud,2026-09-23,1,51.09,3,Pulizie,38,51.09,Bassa
+C0415,Nord,2026-09-23,3,121.28,27,Piccole riparazioni,38,40.43,Bassa
+C0416,Est,2026-09-23,1,48.82,13,Pulizie,38,48.82,Bassa
+C0417,Ovest,2026-09-26,1,62.87,4,Pulizie,35,62.87,Bassa
+C0418,Nord,2026-09-26,1,61.26,1,Giardinaggio,35,61.26,Bassa
+C0419,Centro,2026-09-26,1,41.12,35,Traslochi,35,41.12,Bassa
+C0420,Nord,2026-09-27,3,111.31,20,Assistenza informatica,34,37.1,Bassa
+C0421,Nord,2026-09-27,3,194.17,30,Giardinaggio,34,64.72,Media
+C0422,Est,2026-09-27,1,82.93,32,Pulizie,34,82.93,Bassa
+C0423,Ovest,2026-09-28,3,123.91,15,Pulizie,33,41.3,Bassa
+C0424,Centro,2026-09-28,1,48.6,32,Giardinaggio,33,48.6,Bassa
+C0425,Est,2026-09-29,1,66.19,31,Pulizie,32,66.19,Bassa
+C0426,Est,2026-09-30,1,37.18,14,Piccole riparazioni,31,37.18,Bassa
+C0427,Centro,2026-09-30,2,111.62,28,Assistenza informatica,31,55.81,Bassa
+C0428,Centro,2026-09-30,3,183.82,4,Pulizie,31,61.27,Media
+C0429,Nord,2026-10-01,1,73.22,27,Giardinaggio,30,73.22,Bassa
+C0430,Sud,2026-10-01,1,63.9,7,Pulizie,30,63.9,Bassa
+C0431,Nord,2026-10-03,2,87.95,15,Pulizie,28,43.98,Bassa
+C0432,Est,2026-10-03,3,132.71,7,Assistenza informatica,28,44.24,Bassa
+C0433,Centro,2026-10-04,2,95.47,10,Assistenza informatica,27,47.74,Bassa
+C0434,Nord,2026-10-05,2,127.78,23,Giardinaggio,26,63.89,Bassa
+C0435,Est,2026-10-05,2,140.99,2,Pulizie,26,70.5,Bassa
+C0436,Est,2026-10-06,1,50.77,24,Pulizie,25,50.77,Bassa
+C0437,Est,2026-10-06,2,99.41,9,Pulizie,25,49.7,Bassa
+C0438,Nord,2026-10-07,2,125.23,3,Piccole riparazioni,24,62.62,Bassa
+C0439,Centro,2026-10-07,2,106.95,5,Giardinaggio,24,53.48,Bassa
+C0440,Centro,2026-10-07,3,115.36,13,Traslochi,24,38.45,Bassa
+C0441,Est,2026-10-07,2,126.48,7,Assistenza informatica,24,63.24,Bassa
+C0442,Nord,2026-10-07,2,98.18,5,Piccole riparazioni,24,49.09,Bassa
+C0443,Est,2026-10-07,2,104.15,4,Assistenza informatica,24,52.08,Bassa
+C0444,Centro,2026-10-07,2,107.0,23,Pulizie,24,53.5,Bassa
+C0445,Est,2026-10-08,2,94.18,7,Giardinaggio,23,47.09,Bassa
+C0446,Nord,2026-10-08,3,168.68,14,Giardinaggio,23,56.23,Media
+C0447,Sud,2026-10-09,2,121.22,5,Assistenza informatica,22,60.61,Bassa
+C0448,Ovest,2026-10-09,2,88.44,3,Pulizie,22,44.22,Bassa
+C0449,Sud,2026-10-09,3,127.72,21,Assistenza informatica,22,42.57,Bassa
+C0450,Ovest,2026-10-10,3,154.34,15,Pulizie,21,51.45,Bassa
+C0451,Nord,2026-10-12,1,36.25,5,Assistenza informatica,19,36.25,Bassa
+C0452,Centro,2026-10-12,1,33.84,19,Pulizie,19,33.84,Bassa
+C0453,Nord,2026-10-13,2,67.98,8,Assistenza informatica,18,33.99,Bassa
+C0454,Centro,2026-10-14,2,103.89,9,Giardinaggio,17,51.94,Bassa
+C0455,Centro,2026-10-15,3,121.51,1,Giardinaggio,16,40.5,Bassa
+C0456,Ovest,2026-10-15,1,70.6,9,Pulizie,16,70.6,Bassa
+C0457,Centro,2026-10-16,2,149.34,11,Piccole riparazioni,15,74.67,Bassa
+C0458,Est,2026-10-16,1,65.42,6,Piccole riparazioni,15,65.42,Bassa
+C0459,Centro,2026-10-16,2,107.03,5,Pulizie,15,53.52,Bassa
+C0460,Centro,2026-10-17,3,109.62,8,Giardinaggio,14,36.54,Bassa
+C0461,Nord,2026-10-17,3,145.91,2,Giardinaggio,14,48.64,Bassa
+C0462,Sud,2026-10-18,2,99.5,6,Assistenza informatica,13,49.75,Bassa
+C0463,Est,2026-10-18,2,117.82,1,Assistenza informatica,13,58.91,Bassa
+C0464,Est,2026-10-18,3,143.28,4,Assistenza informatica,13,47.76,Bassa
+C0465,Centro,2026-10-19,3,227.56,0,Assistenza informatica,12,75.85,Media
+C0466,Sud,2026-10-19,3,122.69,5,Assistenza informatica,12,40.9,Bassa
+C0467,Centro,2026-10-19,2,149.2,3,Giardinaggio,12,74.6,Bassa
+C0468,Est,2026-10-19,3,158.21,6,Assistenza informatica,12,52.74,Bassa
+C0469,Centro,2026-10-19,1,46.87,7,Giardinaggio,12,46.87,Bassa
+C0470,Nord,2026-10-20,1,60.43,3,Pulizie,11,60.43,Bassa
+C0471,Est,2026-10-21,3,104.15,4,Piccole riparazioni,10,34.72,Bassa
+C0472,Est,2026-10-22,3,181.88,9,Giardinaggio,9,60.63,Media
+C0473,Nord,2026-10-22,3,115.46,8,Pulizie,9,38.49,Bassa
+C0474,Ovest,2026-10-22,2,86.45,9,Piccole riparazioni,9,43.22,Bassa
+C0475,Est,2026-10-23,3,187.08,3,Assistenza informatica,8,62.36,Media
+C0476,Nord,2026-10-23,3,118.74,2,Piccole riparazioni,8,39.58,Bassa
+C0477,Nord,2026-10-23,1,47.59,3,Pulizie,8,47.59,Bassa
+C0478,Est,2026-10-23,2,156.91,3,Pulizie,8,78.46,Bassa
+C0479,Nord,2026-10-23,1,54.93,2,Traslochi,8,54.93,Bassa
+C0480,Nord,2026-10-24,2,50.19,2,Assistenza informatica,7,25.1,Bassa
+C0481,Nord,2026-10-24,1,56.22,6,Pulizie,7,56.22,Bassa
+C0482,Nord,2026-10-25,1,60.85,0,Traslochi,6,60.85,Bassa
+C0483,Sud,2026-10-25,1,69.03,0,Pulizie,6,69.03,Bassa
+C0484,Nord,2026-10-25,3,136.99,0,Non indicata,6,45.66,Bassa
+C0485,Centro,2026-10-25,3,169.5,1,Pulizie,6,56.5,Media
+C0486,Sud,2026-10-26,3,163.2,0,Giardinaggio,5,54.4,Bassa
+C0487,Ovest,2026-10-26,1,76.16,3,Assistenza informatica,5,76.16,Bassa
+C0488,Ovest,2026-10-26,3,257.53,5,Pulizie,5,85.84,Media
+C0489,Nord,2026-10-26,2,143.58,3,Traslochi,5,71.79,Bassa
+C0490,Centro,2026-10-26,1,40.7,5,Pulizie,5,40.7,Bassa
+C0491,Est,2026-10-27,2,126.73,0,Pulizie,4,63.36,Bassa
+C0492,Ovest,2026-10-27,2,108.17,3,Assistenza informatica,4,54.08,Bassa
+C0493,Est,2026-10-28,1,44.96,1,Piccole riparazioni,3,44.96,Bassa
+C0494,Ovest,2026-10-28,1,44.23,0,Pulizie,3,44.23,Bassa
+C0495,Centro,2026-10-29,1,60.69,2,Piccole riparazioni,2,60.69,Bassa
+C0496,Ovest,2026-10-30,1,57.19,0,Piccole riparazioni,1,57.19,Bassa
+C0497,Centro,2026-10-30,2,122.25,0,Assistenza informatica,1,61.12,Bassa
+C0498,Centro,2026-10-31,2,146.12,0,Assistenza informatica,0,73.06,Bassa
+C0499,Centro,2026-10-31,3,169.05,0,Pulizie,0,56.35,Media
+C0500,Sud,2026-10-31,2,74.77,0,Non indicata,0,37.38,Bassa

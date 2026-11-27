@@ -1,0 +1,6 @@
+# Impostazioni della dashboard Streamlit (lette avviando streamlit dalla cartella del progetto)
+[theme]
+base = "light"
+
+[browser]
+gatherUsageStats = false
